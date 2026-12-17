@@ -1,7 +1,21 @@
 import 'dart:math';
 import 'package:flutter/material.dart';
 
-void main() => runApp(const MaterialApp(home: Home()));
+void main() {
+  runApp(const MyApp());
+}
+
+class MyApp extends StatelessWidget {
+  const MyApp({super.key});
+
+  @override
+  Widget build(BuildContext context) {
+    return MaterialApp(
+      title: 'Age Calculator',
+      home: const Home(),
+    );
+  }
+}
 
 class Home extends StatefulWidget {
   const Home({super.key});
